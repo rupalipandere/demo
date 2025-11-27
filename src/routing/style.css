@@ -1,0 +1,8 @@
+body {
+  background-color: lightcoral;
+}
+nav a {
+  background-color: darkred;
+  color: white;
+  padding: 10px;
+}
